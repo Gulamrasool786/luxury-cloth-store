@@ -6,6 +6,13 @@ import app from "./src/app.js";
 
 import connectDB from "./src/config/db.js";
 
+/*
+ * This entry file runs only on Vercel.
+ * Local development uses src/server.js.
+ */
+process.env.NODE_ENV =
+  "production";
+
 let databaseConnectionPromise =
   null;
 
