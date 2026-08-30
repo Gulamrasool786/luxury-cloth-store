@@ -1,0 +1,86 @@
+# ==========================================
+# DEPENDENCIES
+# ==========================================
+
+node_modules/
+**/node_modules/
+
+# ==========================================
+# ENVIRONMENT SECRETS
+# ==========================================
+
+.env
+.env.*
+**/.env
+**/.env.*
+
+!.env.example
+!**/.env.example
+
+# ==========================================
+# PRODUCTION BUILDS
+# ==========================================
+
+dist/
+dist-ssr/
+build/
+**/dist/
+**/dist-ssr/
+**/build/
+
+# ==========================================
+# LOGS
+# ==========================================
+
+logs/
+**/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# LOCAL PRODUCT IMPORT FILES
+# ==========================================
+
+server/data/bulk-images/
+server/data/bulk-products.json
+
+# ==========================================
+# LOCAL UPLOADS
+# ==========================================
+
+uploads/
+server/uploads/
+
+# ==========================================
+# EDITORS AND OPERATING SYSTEM
+# ==========================================
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.sw?
+
+# ==========================================
+# TEST AND COVERAGE OUTPUT
+# ==========================================
+
+coverage/
+.nyc_output/
+
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
+
+*.tmp
+*.temp
+.cache/
