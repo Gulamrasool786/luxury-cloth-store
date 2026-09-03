@@ -240,9 +240,9 @@ Full administrative credentials are not published because unrestricted admin acc
 
 Deployment links will be added after production deployment:
 
-- Frontend — Vercel: Coming soon
-- Frontend — Netlify: Coming soon
-- Backend API: Coming soon
+- Frontend — Vercel: https://luxury-cloth-store-gclb.vercel.app/
+- Frontend — Netlify: https://elegance-luxury-store.netlify.app/
+- Backend API: https://luxury-cloth-store.vercel.app/api/
 
 ## Author
 
